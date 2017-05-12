@@ -2,7 +2,7 @@
 ================================================
 
 Combat and movement take place on a hexagonal grid. Two types of
-distance are referred to in WARRIOR & WIZARD: hexes and multihexes. A
+distance are referred to in In The Dungeon: hexes and multihexes. A
 hex is simply one space on the map; a multihex refers to one hex plus
 the six hexes immediately surrounding and touching it. One hex is
 approximately one yard (or one meter); one combat turn is approximately
